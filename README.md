@@ -1,291 +1,127 @@
-<!--
-ROOT_ACCESS // SATHVIK GHOSH
-CLASSIFICATION: ENGINEERING PROFILE
-VISUAL MODE: MONOCHROME NEON GREEN
--->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:000000,50:071407,100:000000&text=ROOT_ACCESS&fontSize=65&fontColor=39FF14&fontAlignY=45&desc=ENGINEERING%20THE%20INTELLIGENCE%20BEHIND%20THE%20MACHINE&descSize=12&descColor=8AFF80&descAlignY=68&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1800&pause=600&color=39FF14&center=true&vCenter=true&width=750&height=50&lines=%3E+INITIALIZING+NEURAL+NETWORKS...;%3E+LOADING+MACHINE+LEARNING+PROTOCOLS...;%3E+ACCESSING+COMPUTATIONAL+SYSTEMS...;%3E+EXPLORING+DEEP+LEARNING+ARCHITECTURES...;%3E+SATHVIK_GHOSH%3A%3ASYSTEM_ONLINE" alt="Terminal animation"/>
+<img width="100%" src="./assets/hero.svg" alt="Sathvik Ghosh: engineering the intelligence behind the machine"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=for-the-badge&labelColor=000000"/>
-<img src="https://img.shields.io/badge/ACCESS-ENGINEERING-39FF14?style=for-the-badge&labelColor=000000"/>
-<img src="https://komarev.com/ghpvc/?username=sathvik-ghosh&style=for-the-badge&color=39FF14&label=VISITORS"/>
-
-</div>
-
----
-
-```bash
-┌──[root@sathvik]─[~]
-└──$ whoami
-
-SATHVIK GHOSH
-Computer Science & Engineering
-SRM Institute of Science and Technology
-
-[+] Software Engineering
-[+] Artificial Intelligence
-[+] Machine Learning
-[+] Deep Learning
-[+] Backend Architecture
-
-└──$ status
-[ONLINE] Always learning. Always building.
-```
-
-## `01 // OPERATOR PROFILE`
-
-**Sathvik Ghosh**
-
-Computer Science undergraduate passionate about intelligent systems, computational thinking and software engineering.
-
-Exploring the intersection of machine learning, deep learning, algorithms and scalable backend systems.
-
-My interests lie in understanding how data transforms into representations, how neural networks learn patterns, and how engineering turns complex ideas into functional systems.
-
-> Think like a researcher. Build like an engineer. Debug like a hacker.
-
----
-
-## `02 // NEURAL INTELLIGENCE`
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=39FF14"/>
-
-<table>
-<tr>
-<td width="50%">
-
-### [01] MACHINE LEARNING
-
-```text
-> SUPERVISED LEARNING
-> UNSUPERVISED LEARNING
-> FEATURE ENGINEERING
-> CLASSIFICATION
-> REGRESSION
-> PATTERN RECOGNITION
-```
-
-</td>
-<td width="50%">
-
-### [02] DEEP LEARNING
-
-```text
-> NEURAL NETWORKS
-> CNN ARCHITECTURES
-> RNN ARCHITECTURES
-> TRANSFORMERS
-> REPRESENTATION LEARNING
-> MODEL OPTIMIZATION
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### [03] SOFTWARE ENGINEERING
-
-```text
-> BACKEND DEVELOPMENT
-> API ARCHITECTURE
-> DATABASE SYSTEMS
-> FULL-STACK ENGINEERING
-> SYSTEM DESIGN
-```
-
-</td>
-<td width="50%">
-
-### [04] ALGORITHMIC SYSTEMS
-
-```text
-> DATA STRUCTURES
-> ALGORITHM DESIGN
-> COMPLEXITY ANALYSIS
-> PROBLEM SOLVING
-> COMPUTATIONAL THINKING
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## `03 // TECHNOLOGY ARSENAL`
-
-**LANGUAGES**
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,java,typescript,javascript,sql&theme=dark"/>
-</p>
-
-**AI / MACHINE LEARNING**
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
-</p>
-
-**BACKEND / FRONTEND**
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind&theme=dark"/>
-</p>
-
-**DATABASE / INFRASTRUCTURE**
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,linux&theme=dark"/>
-</p>
-
----
-
-## `04 // CLASSIFIED ENGINEERING FILES`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### `FILE_001 // LOGMIND`
-
-<img src="https://img.shields.io/badge/CLASSIFICATION-NEURO--SYMBOLIC-39FF14?style=flat-square&labelColor=000000"/>
-
-**Code Intelligence & Telemetric Augmentation**
-
-An intelligent observability platform combining static analysis, runtime telemetry, anomaly detection and AI-assisted reasoning.
-
-```text
-[+] AST ANALYSIS
-[+] MISSING LOG DETECTION
-[+] RUNTIME INTELLIGENCE
-[+] INCIDENT CORRELATION
-[+] AI PATCH GENERATION
-```
-
-`TYPESCRIPT` `REACT` `NODE.JS` `PYTHON`
-
-[ACCESS REPOSITORY ↗](https://github.com/sathvik-ghosh/logmind)
-
-</td>
-<td width="50%" valign="top">
-
-### `FILE_002 // RAPIDO`
-
-<img src="https://img.shields.io/badge/CLASSIFICATION-FULL--STACK-39FF14?style=flat-square&labelColor=000000"/>
-
-**Ride-Hailing Application**
-
-A full-stack mobility platform featuring rider and driver workflows, authentication and payment functionality.
-
-```text
-[+] AUTHENTICATION
-[+] RIDER DASHBOARD
-[+] DRIVER DASHBOARD
-[+] PAYMENT SYSTEM
-[+] DATABASE INTEGRATION
-```
-
-`HTML` `CSS` `PHP` `DATABASES`
-
-[ACCESS REPOSITORY ↗](https://github.com/Group-6-MTC/Rapido-clone)
-
-</td>
-</tr>
-</table>
-
----
-
-## `05 // NEURAL NETWORK VISUALIZATION`
-
-```text
-                     INPUT DATA
-                         |
-                         v
-              +--------------------+
-              |    INPUT LAYER     |
-              +--------------------+
-                   /   |   \
-                  /    |    \
-                 v     v     v
-              [ O ]  [ O ]  [ O ]
-                |\    /|\    /|
-                | \  / | \  / |
-                |  \/  |  \/  |
-              [ O ]  [ O ]  [ O ]
-                |\    /|\    /|
-                | \  / | \  / |
-                |  \/  |  \/  |
-              [ O ]  [ O ]  [ O ]
-                  \    |    /
-                   \   |   /
-                         v
-                +----------------+
-                |  OUTPUT LAYER  |
-                +----------------+
-                         |
-                         v
-                      INFERENCE
-```
-
-`DATA → FEATURES → WEIGHTS → ACTIVATIONS → LEARNING → INFERENCE`
-
----
-
-## `06 // SYSTEM TELEMETRY`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathvik-ghosh&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=000000&title_color=39FF14&icon_color=39FF14&text_color=ADFFAD"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathvik-ghosh&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=000000&title_color=39FF14&text_color=ADFFAD"/>
-
-<br/>
-
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=sathvik-ghosh&theme=chartreuse-dark&hide_border=true&background=000000&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=ADFFAD&dates=7CFF7C"/>
-
-</div>
-
----
-
-## `07 // TERMINAL PHILOSOPHY`
-
-```python
-while True:
-    learn()
-    experiment()
-    build()
-    debug()
-    optimize()
-    evolve()
-```
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:000000,50:071407,100:000000&text=THINK%20BEYOND%20THE%20CODE.&fontSize=23&fontColor=39FF14&animation=fadeIn"/>
-
-<a href="https://github.com/sathvik-ghosh">
-<img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=000000"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-39FF14?style=for-the-badge&logo=linkedin&logoColor=000000"/>
-</a>
+<a href="#-choose-your-door"><img src="https://img.shields.io/badge/▶_PRESS_START-FF2BD6?style=for-the-badge&labelColor=000000" alt="Press start"/></a>
+<a href="#-boss-missions"><img src="https://img.shields.io/badge/⚔_BOSS_MISSIONS-00F0FF?style=for-the-badge&labelColor=000000" alt="Boss missions"/></a>
+<a href="#-live-telemetry"><img src="https://img.shields.io/badge/📡_TELEMETRY-39FF14?style=for-the-badge&labelColor=000000" alt="Telemetry"/></a>
+<img src="https://komarev.com/ghpvc/?username=sathvik-ghosh&style=for-the-badge&color=FFE600&label=INTRUDERS" alt="Visitor count"/>
 
 <br/><br/>
 
+<img width="100%" src="./assets/boot.svg" alt="Boot sequence: Computer Science and Engineering student at SRM Institute of Science and Technology"/>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
+</div>
+
+## 🚪 CHOOSE YOUR DOOR
+
+> You've breached the mainframe. **Click a door. Choose wisely.**
+
+<details>
+<summary><b>🟢 DOOR 01 ・ WHO IS THIS HUMAN?</b></summary>
+<br/>
+
+**Sathvik Ghosh**, Computer Science undergraduate at SRM Institute of Science and Technology.
+
+I'm passionate about intelligent systems, computational thinking and software engineering, exploring where machine learning, deep learning, algorithms and scalable backends collide.
+
+I want to understand how data turns into representations, how neural networks learn patterns, and how engineering turns wild ideas into things that actually run.
+
+> **Think like a researcher. Build like an engineer. Debug like a hacker.**
+
+</details>
+
+<details>
+<summary><b>🟣 DOOR 02 ・ OPEN THE SKILL TREE</b></summary>
+<br/>
+
 ```text
-[SYSTEM] SATHVIK_GHOSH
-[STATUS] EVOLVING
-[ACCESS] GRANTED
+SATHVIK
+├── 🧠 MACHINE LEARNING
+│   ├── Supervised / Unsupervised Learning
+│   ├── Feature Engineering
+│   ├── Classification / Regression
+│   └── Pattern Recognition
+├── 🕸️ DEEP LEARNING
+│   ├── Neural Networks / CNNs / RNNs
+│   ├── Transformers
+│   ├── Representation Learning
+│   └── Model Optimization
+├── ⚙️ SOFTWARE ENGINEERING
+│   ├── Backend Development / API Architecture
+│   ├── Database Systems
+│   ├── Full-Stack Engineering
+│   └── System Design
+└── ♟️ ALGORITHMIC SYSTEMS
+    ├── Data Structures / Algorithm Design
+    ├── Complexity Analysis
+    └── Problem Solving / Computational Thinking
 ```
 
-**END OF TRANSMISSION.**
+</details>
+
+<details>
+<summary><b>🔴 DOOR 03 ・ DO NOT OPEN</b></summary>
+<br/>
+
+```diff
+- WARNING: you were told not to open this.
++ Curiosity detected. You're hired as co-debugger.
+```
+
+```python
+while alive:
+    learn(); experiment(); build()
+    if it_breaks:
+        debug()          # it_breaks is usually True
+    optimize(); evolve()
+```
+
+</details>
+
+<div align="center">
+
+<img width="100%" src="./assets/neural.svg" alt="Animated neural network turning data, curiosity, coffee and bugs into shipped software"/>
+
+<br/><br/>
+
+<img width="100%" src="./assets/arsenal.svg" alt="C++, Python, Java, TypeScript, JavaScript, SQL, PyTorch, TensorFlow, scikit-learn, OpenCV, Node.js, Express, React, Next.js, Tailwind, PostgreSQL, MySQL, Docker, Git, GitHub, Linux"/>
+
+</div>
+
+## ⚔ BOSS MISSIONS
+
+<div align="center">
+
+<a href="https://github.com/sathvik-ghosh/logmind"><img width="49%" src="./assets/logmind.svg" alt="LogMind: observability platform combining static analysis, runtime telemetry, anomaly detection and AI-assisted reasoning"/></a>
+<a href="https://github.com/Group-6-MTC/Rapido-clone"><img width="49%" src="./assets/rapido.svg" alt="Rapido: full-stack ride-hailing app with rider and driver workflows, authentication and payments"/></a>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
+</div>
+
+## 📡 LIVE TELEMETRY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathvik-ghosh&show_icons=true&hide_border=true&bg_color=03060a&title_color=FF2BD6&icon_color=00F0FF&text_color=39FF14" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathvik-ghosh&layout=compact&hide_border=true&bg_color=03060a&title_color=00F0FF&text_color=39FF14" alt="Top languages"/>
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=sathvik-ghosh&hide_border=true&background=03060a&ring=FF2BD6&fire=FFE600&currStreakNum=39FF14&sideNums=00F0FF&currStreakLabel=FF2BD6&sideLabels=39FF14&dates=8AFF80" alt="Contribution streak"/>
+
+### 🐍 THE SNAKE THAT EATS MY COMMITS
+
+<img width="100%" src="https://raw.githubusercontent.com/sathvik-ghosh/sathvik-ghosh/output/snake.svg" alt="Snake animation eating the contribution graph"/>
+
+<br/><br/>
+
+<img width="100%" src="./assets/footer.svg" alt="Think beyond the code. End of transmission."/>
+
+<a href="https://github.com/sathvik-ghosh"><img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-00F0FF?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"/></a>
 
 </div>
