@@ -255,7 +255,7 @@ Because sometimes the most interesting solutions come from asking questions nobo
 ROOT@sathvik:~$ exit
 
 CONNECTION TERMINATED.
-THE EXPERIMENT CONTINUES.
+THE EXPERIMENT CONTINUES...
 ```
 
 **SATHVIK GHOSH // END OF TRANSMISSION**
